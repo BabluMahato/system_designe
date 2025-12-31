@@ -1,0 +1,13 @@
+
+cmake_minimum_required(VERSION 3.16)
+project(singleton
+        VERSION 0.0.1
+        DESCRIPTION "The leading Helloworld program"
+        LANGUAGES C CXX)
+
+add_executable(singletonBinary logger.cpp 
+                               user.cpp)
+
+target_compile_features(singletonBinary PRIVATE cxx_std_11)
+
+target_include_directories(singletonBinary PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../include)
